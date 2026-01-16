@@ -78,8 +78,13 @@ function Home() {
           {tagline}
         </h2>
       </div>
-      <div className="mt-5 md:mt-0">
-        <img ref={myimageref} className="w-1/2 md:ml-auto" src={img} alt="Pavan MG" />
+      <div className="mt-5 md:mt-0 w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden md:ml-auto">
+        <img
+          ref={myimageref}
+          src={img}
+          alt="Suraj More"
+          className="w-full h-full object-cover"
+        />
       </div>
     </main>
   );

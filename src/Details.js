@@ -3,7 +3,7 @@
 import logogradient from "./assets/logo.svg";
 import logo from "./assets/logo2.svg";
 // Profile Image
-import profile from "./assets/profile.jpg";
+import profile from "./assets/portfoli-photo.png";
 // Tech stack images
 import html from "./assets/techstack/html.png";
 import css from "./assets/techstack/css.png";
@@ -35,43 +35,37 @@ export const logos = {
 
 // Enter your Personal Details here
 export const personalDetails = {
-  name: "Pavan MG",
-  tagline: "I build things for web",
+  name: "Suraj More",
+  tagline: "Engineer | python Backend Developer | Web Developer",
   img: profile,
-  about: `Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.`,
+  about: `
+I am an engineer with a strong foundation in computer science and a master’s degree in data science. 
+I enjoy building clean, functional web applications and continuously improving my technical skills.
+
+Beyond technology, I have a deep interest in psychology and human behavior, especially how early life 
+experiences shape adult personality, discipline, and relationships. This perspective helps me think 
+more deeply about users, design, and real-world impact.
+
+I am currently focused on strengthening my fundamentals, building meaningful projects, and preparing 
+myself for opportunities where I can combine logic, creativity, and empathy.
+  `,
 };
 
 // Enter your Social Media URLs here
 export const socialMediaUrl = {
-  linkdein: "https://www.linkedin.com/",
-  github: "https://www.github.com/",
-  twitter: "https://twitter.com/",
-  instagram: "https://www.instagram.com/",
+  linkdein: "https://www.linkedin.com/in/suraj-more-832ba13a5/",
+  github: "https://github.com/surajmore6037",
 };
 
 // Enter your Work Experience here
 export const workDetails = [
   {
-    Position: "Frontend Web Developer",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
+    Position: "python backend developer",
+    Company: `cognizant`,
+    Location: "pune",
     Type: "Full Time",
-    Duration: "Sep 2021 - Dec 2021",
-  },
-  {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
-  },
-  {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
-  },
+    Duration: "may 2023 - current",
+  }
 ];
 
 // Enter your Education Details here
@@ -84,11 +78,11 @@ export const eduDetails = [
     Duration: "Jan 2022 - Present",
   },
   {
-    Position: "Bachelor in Electronics & Communication",
-    Company: `Your College Name here`,
+    Position: "Bachelor in information science and engineering",
+    Company: `SDM College of Engineering and Technology dharwad`,
     Location: "Bengaluru",
     Type: "Full Time",
-    Duration: "Aug 2020 - Present",
+    Duration: "Aug 2021 - may 2024",
   },
 ];
 
@@ -113,63 +107,41 @@ export const techStackDetails = {
 // Enter your Project Details here
 export const projectDetails = [
   {
-    title: "Project title 1",
+    title: "FastAPI JWT Authentication",
     image: projectImage1,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
+    description: `Built a learning-focused backend API using Python and FastAPI to understand secure REST API design. Implemented JWT-based authentication, user registration and login flows, role-based access control, and PostgreSQL database integration. Focused on clean architecture, API security, and backend best practices.`,
+    techstack: "python, FastAPI, PostgreSQL, JWT",
     previewLink: "https://google.com",
     githubLink: "https://github.com",
   },
   {
-    title: "Project title 2",
+    title: "Web-Scraping-Project",
     image: projectImage2,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
+    description: `A Python script demonstrating automated web scraping of product pricing data from a sample e-commerce page using BeautifulSoup and Requests. This project extracts relevant fields such as product name and price, and serves as a foundation for building more advanced data collection and analysis pipelines.`,
+    techstack: "python webscrapping, BeautifulSoup, Requests",
     previewLink: "https://google.com",
-    githubLink: "https://github.com",
+    githubLink: "https://github.com/surajmore6037/Web-Scraping-Project",
   },
   {
-    title: "Project title 3",
+    title: "FastAPI application with Oauth2 login using JWT",
     image: projectImage3,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
+    description: `A demonstration of user authentication in FastAPI using OAuth2 with JWT (JSON Web Tokens). This project shows how to implement secure login, token generation, and protected routes using FastAPI’s built-in OAuth2 support. It’s a practical reference for building token-based auth flows in Python backend applications.`,
+    techstack: "python, FastAPI, OAuth2, JWT, dockerfiles",
     previewLink: "https://google.com",
-    githubLink: "https://github.com",
+    githubLink: "https://github.com/surajmore6037/fastapi-oauth-jwt",
   },
   {
-    title: "Project title 4",
+    title: "WebScraping",
     image: projectImage4,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
+    description: `A Python web scraping example using BeautifulSoup and Pandas that demonstrates extracting structured data from HTML and organizing it into a DataFrame for analysis. This project showcases core concepts of parsing web content, navigating HTML tags, and converting scraped data into tabular form suitable for further processing, visualization`,
+    techstack: "python, webscrapping, BeautifulSoup, Pandas",
     previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 5",
-    image: projectImage5,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 6",
-    image: projectImage6,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
+    githubLink: "https://github.com/surajmore6037/WebScraping",
+  }
 ];
 
 // Enter your Contact Details here
 export const contactDetails = {
-  email: "hi@example.com",
-  phone: "+91 12345 67890",
+  email: "surajmore9158@gmail.com",
+  phone: "+91 8625912603",
 };
